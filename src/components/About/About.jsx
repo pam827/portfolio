@@ -63,9 +63,8 @@ export default function About() {
             </h2>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', color: 'var(--text-2)', fontSize: '16px' }}>
               <p>
-                I'm Pamilerin — a Full-Stack Web Developer studying Industrial Relations
-                and Personnel Management at Lagos State University. My path into tech wasn't
-                traditional, and that's exactly what makes my perspective different.
+                I'm Pamilerin — a Full-Stack Web Developer
+                . My path into tech wasn't traditional, and that's exactly what makes my perspective different.
               </p>
               <p>
                 I started with curiosity — wondering how websites actually work behind the scenes.
